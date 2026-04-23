@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+*.egg-info/
+
+# Preprocessed data (can be regenerated with preprocessing.ipynb)
+data/
+training_set_human.jsonl
+
+# Model weights and training outputs
+output/
+lora_model/
+evaluation_qwen/
+*.zip
+*.pt
+*.safetensors
+*.bin
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Virtual environment
+venv/
+env/
